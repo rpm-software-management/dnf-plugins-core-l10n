@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-02 09:11+0000\n"
-"PO-Revision-Date: 2026-11-23 17:18+0000\n"
+"PO-Revision-Date: 2026-12-03 15:56+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf/dnf-"
 "plugins-core-l10n-master/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: plugins/builddep.py:45
 msgid "[PACKAGE|PACKAGE.spec]"
@@ -35,7 +35,7 @@ msgstr "pakotnes, kuru būvēšanas atkarības instalēt"
 
 #: plugins/builddep.py:93
 msgid "define a macro for spec file parsing"
-msgstr "definēt makro spec faila parsēšanai"
+msgstr "definēt makro spec datnes parsēšanai"
 
 #: plugins/builddep.py:95
 msgid "skip build dependencies not available in repositories"
@@ -43,7 +43,7 @@ msgstr "izlaist būvēšanas atkarības, kas nav pieejamas repozitorijos"
 
 #: plugins/builddep.py:98
 msgid "treat commandline arguments as spec files"
-msgstr "uzskatīt komandrindas argumentus par spec failiem"
+msgstr "uzskatīt komandrindas argumentus par spec datnēm"
 
 #: plugins/builddep.py:100
 msgid "treat commandline arguments as source rpm"
@@ -68,7 +68,7 @@ msgstr "Nav atbilstošas instalējamās pakotnes: „%s”"
 #: plugins/builddep.py:191
 #, python-format
 msgid "Failed to open: '%s', not a valid source rpm file."
-msgstr "Neizdevās atvērt: „%s”, nav derīgs pirmkoda rpm fails."
+msgstr "Neizdevās atvērt: „%s”, nav derīga pirmkoda rpm datne."
 
 #: plugins/builddep.py:204 plugins/builddep.py:224 plugins/builddep.py:241
 msgid "Not all dependencies satisfied"
@@ -83,7 +83,7 @@ msgstr ""
 #: plugins/builddep.py:215
 #, python-format
 msgid "Failed to open: '%s', not a valid spec file: %s"
-msgstr "Neizdevās atvērt: „%s”, nav derīgs spec fails: %s"
+msgstr "Neizdevās atvērt: „%s”, nav derīga spec datne: %s"
 
 #: plugins/builddep.py:234 plugins/repoclosure.py:125
 #, python-format
@@ -170,7 +170,7 @@ msgstr "saglabāt pašreizējās opcijas (noderīgi ar --setopt)"
 
 #: plugins/config_manager.py:51
 msgid "add (and enable) the repo from the specified file or url"
-msgstr "pievienot (un iespējot) repozitoriju no norādītā faila vai URL"
+msgstr "pievienot (un iespējot) repozitoriju no norādītās datnes vai URL"
 
 #: plugins/config_manager.py:54
 msgid "print current configuration values to stdout"
@@ -221,7 +221,7 @@ msgstr[2] "Repozitoriju konfigurēšana neizdevās"
 #: plugins/config_manager.py:219
 #, python-format
 msgid "Could not save repo to repofile %s: %s"
-msgstr "Nevarēja saglabāt repozitoriju repozitorija failā %s: %s"
+msgstr "Nevarēja saglabāt repozitoriju repozitorija datnē %s: %s"
 
 #: plugins/copr.py:71
 msgid "y"
@@ -394,7 +394,7 @@ msgid ""
 "about Copr hub - the default one was assumed. Re-enable the project to fix "
 "this."
 msgstr ""
-"* Šiem copr ir vecā formāta repozitorija fails bez informācijas par Copr "
+"* Šiem copr ir vecā formāta repozitorija datne bez informācijas par Copr "
 "centru — pieņemts noklusējuma centrs. Lai to labotu, atkārtoti iespējojiet "
 "projektu."
 
@@ -469,7 +469,7 @@ msgstr ""
 "\n"
 "Ja vēlaties iespējot ne-noklusējuma repozitoriju, lietojiet šo komandu:\n"
 "  'dnf copr enable {0} <repository>'\n"
-"Taču ņemiet vērā, ka instalētais repozitorija fails, visticamāk, būs jālabo "
+"Taču ņemiet vērā, ka instalētā repozitorija datne, visticamāk, būs jālabo "
 "pašrocīgi."
 
 #: plugins/copr.py:528
@@ -555,7 +555,7 @@ msgstr "Playground repozitoriji sekmīgi atjaunināti."
 
 #: plugins/debug.py:53
 msgid "dump information about installed rpm packages to file"
-msgstr "izmest informāciju par instalētajām rpm pakotnēm failā"
+msgstr "izmest informāciju par instalētajām rpm pakotnēm datnē"
 
 #: plugins/debug.py:67
 msgid "do not attempt to dump the repository contents."
@@ -563,7 +563,7 @@ msgstr "nemēģināt izmest repozitorija saturu."
 
 #: plugins/debug.py:70
 msgid "optional name of dump file"
-msgstr "izmetes faila nosaukums (neobligāts)"
+msgstr "izmetes datnes nosaukums (neobligāts)"
 
 #: plugins/debug.py:95
 #, python-format
@@ -572,7 +572,7 @@ msgstr "Izvade ierakstīta: %s"
 
 #: plugins/debug.py:172
 msgid "restore packages recorded in debug-dump file"
-msgstr "atjaunot debug-dump failā ierakstītās pakotnes"
+msgstr "atjaunot debug-dump datnē ierakstītās pakotnes"
 
 #: plugins/debug.py:185
 msgid "output commands that would be run to stdout."
@@ -604,7 +604,7 @@ msgstr ""
 
 #: plugins/debug.py:202
 msgid "name of dump file"
-msgstr "izmetes faila nosaukums"
+msgstr "izmetes datnes nosaukums"
 
 #: plugins/debug.py:273
 #, python-format
@@ -614,7 +614,7 @@ msgstr "Pakotne %s nav pieejama"
 #: plugins/debug.py:283
 #, python-format
 msgid "Bad dnf debug file: %s"
-msgstr "Slikts dnf atkļūdošanas fails: %s"
+msgstr "Slikta dnf atkļūdošanas datne: %s"
 
 #: plugins/debuginfo-install.py:57
 msgid "install debuginfo packages"
@@ -650,7 +650,7 @@ msgstr "Nevar atrast atbilsmi"
 
 #: plugins/download.py:41
 msgid "Download package to current directory"
-msgstr "Lejupielādēt pakotni pašreizējā direktorijā"
+msgstr "Lejupielādēt pakotni pašreizējā mapē"
 
 #: plugins/download.py:51
 msgid "packages to download"
@@ -766,19 +766,19 @@ msgstr "Nevar ģenerēt grupas ID no „{}”. Lūdzu, norādiet grupas ID ar --
 
 #: plugins/groups_manager.py:79
 msgid "create and edit groups metadata file"
-msgstr "izveidot un rediģēt grupu metadatu failu"
+msgstr "izveidot un rediģēt grupu metadatu datni"
 
 #: plugins/groups_manager.py:90
 msgid "load groups metadata from file"
-msgstr "ielādēt grupu metadatus no faila"
+msgstr "ielādēt grupu metadatus no datnes"
 
 #: plugins/groups_manager.py:93
 msgid "save groups metadata to file"
-msgstr "saglabāt grupu metadatus failā"
+msgstr "saglabāt grupu metadatus datnē"
 
 #: plugins/groups_manager.py:95
 msgid "load and save groups metadata to file"
-msgstr "ielādēt un saglabāt grupu metadatus failā"
+msgstr "ielādēt un saglabāt grupu metadatus datnē"
 
 #: plugins/groups_manager.py:97
 msgid "print the result metadata to stdout"
@@ -843,12 +843,12 @@ msgstr "Grupu nevar rediģēt, to nenorādot (lietojiet --id vai --name)"
 #: plugins/groups_manager.py:190
 #, python-brace-format
 msgid "Can't load file \"{}\": {}"
-msgstr "Nevar ielādēt failu „{}”: {}"
+msgstr "Nevar ielādēt datni „{}”: {}"
 
 #: plugins/groups_manager.py:206
 #, python-brace-format
 msgid "Can't save file \"{}\": {}"
-msgstr "Nevar saglabāt failu „{}”: {}"
+msgstr "Nevar saglabāt datni „{}”: {}"
 
 #: plugins/groups_manager.py:261
 #, python-brace-format
@@ -875,12 +875,12 @@ msgstr "Uzskaitīt instalētās pakotnes, ko nepieprasa neviena cita pakotne"
 #: plugins/local.py:122
 #, python-brace-format
 msgid "Unable to create a directory '{}' due to '{}'"
-msgstr "Nevar izveidot direktoriju „{}”, iemesls: „{}”"
+msgstr "Nevar izveidot mapi „{}”, iemesls: „{}”"
 
 #: plugins/local.py:126
 #, python-brace-format
 msgid "'{}' is not a directory"
-msgstr "„{}” nav direktorija"
+msgstr "„{}” nav mape"
 
 #: plugins/local.py:135
 #, python-brace-format
@@ -890,7 +890,7 @@ msgstr "Kopē „{}” uz lokālo repozitoriju"
 #: plugins/local.py:141
 #, python-brace-format
 msgid "Can't write file '{}'"
-msgstr "Nevar ierakstīt failu „{}”"
+msgstr "Nevar ierakstīt datni „{}”"
 
 #: plugins/local.py:156
 msgid "Rebuilding local repo"
@@ -898,7 +898,7 @@ msgstr "Pārbūvē lokālo repozitoriju"
 
 #: plugins/manifest.py:28
 msgid "Operations for working with RPM package manifest files"
-msgstr "Darbības ar RPM pakotņu manifesta failiem"
+msgstr "Darbības ar RPM pakotņu manifesta datnēm"
 
 #: plugins/manifest.py:51
 msgid "package specs to be processed"
@@ -906,11 +906,11 @@ msgstr "apstrādājamās pakotņu specifikācijas"
 
 #: plugins/manifest.py:52
 msgid "input file path to use"
-msgstr "lietojamais ievades faila ceļš"
+msgstr "lietojamais ievades datnes ceļš"
 
 #: plugins/manifest.py:53
 msgid "manifest file path to use"
-msgstr "lietojamais manifesta faila ceļš"
+msgstr "lietojamais manifesta datnes ceļš"
 
 #: plugins/manifest.py:54
 msgid "use installed packages for resolving dependencies"
@@ -929,18 +929,18 @@ msgid ""
 "separate packages by basearch into individual manifest files or download "
 "directories"
 msgstr ""
-"sadalīt pakotnes pēc bāzes arhitektūras atsevišķos manifesta failos vai "
-"lejupielādes direktorijās"
+"sadalīt pakotnes pēc bāzes arhitektūras atsevišķās manifesta datnēs vai "
+"lejupielādes mapēs"
 
 #: plugins/manifest.py:84
 #, python-format
 msgid "Input file '%s' does not exist"
-msgstr "Ievades fails „%s” neeksistē"
+msgstr "Ievades datne „%s” neeksistē"
 
 #: plugins/manifest.py:287
 #, python-format
 msgid "Manifest file '%s' does not exist"
-msgstr "Manifesta fails „%s” neeksistē"
+msgstr "Manifesta datne „%s” neeksistē"
 
 #: plugins/manifest.py:292
 #, python-format
@@ -949,8 +949,8 @@ msgid ""
 "the '%s.yaml' suffix, keep only one file, or specify a file explicitly using "
 "the '--manifest' option."
 msgstr ""
-"Direktorijā atrasti vairāki manifesta faili. Lietojiet faila nosaukumu ar "
-"sufiksu „%s.yaml”, atstājiet tikai vienu failu vai norādiet failu eksplicīti "
+"Mapē atrastas vairākas manifesta datnes. Lietojiet datnes nosaukumu ar "
+"sufiksu „%s.yaml”, atstājiet tikai vienu datni vai norādiet datni eksplicīti "
 "ar opciju „--manifest”."
 
 #: plugins/manifest.py:496
@@ -1042,12 +1042,12 @@ msgid ""
 "No installed package found for package name \"{pkg}\" specified in needs-"
 "restarting file \"{file}\"."
 msgstr ""
-"Pakotnes nosaukumam „{pkg}”, kas norādīts needs-restarting failā „{file}”, "
+"Pakotnes nosaukumam „{pkg}”, kas norādīts needs-restarting datnē „{file}”, "
 "nav atrasta instalēta pakotne."
 
 #: plugins/needs_restarting.py:322
 msgid "determine updated binaries that need restarting"
-msgstr "noteikt atjauninātos bināros failus, kuri jāpārstartē"
+msgstr "noteikt atjauninātās binārās datnes, kuras jāpārstartē"
 
 #: plugins/needs_restarting.py:327
 msgid "only consider this user's processes"
@@ -1317,7 +1317,7 @@ msgstr "Neviens nenodrošina: „%s”"
 
 #: plugins/repomanage.py:45
 msgid "Manage a directory of rpm packages"
-msgstr "Pārvaldīt rpm pakotņu direktoriju"
+msgstr "Pārvaldīt rpm pakotņu mapi"
 
 #: plugins/repomanage.py:59
 msgid "Pass either --old or --new, not both!"
@@ -1333,7 +1333,7 @@ msgstr "Norādiet vai nu --old, vai --oldonly, ne abus!"
 
 #: plugins/repomanage.py:100
 msgid "No files to process"
-msgstr "Nav apstrādājamu failu"
+msgstr "Nav apstrādājamu datņu"
 
 #: plugins/repomanage.py:107
 #, python-brace-format
@@ -1362,7 +1362,7 @@ msgstr "Paturamo jaunāko pakotņu skaits N — pēc noklusējuma 1"
 
 #: plugins/repomanage.py:234
 msgid "Path to directory"
-msgstr "Ceļš uz direktoriju"
+msgstr "Ceļš uz mapi"
 
 #: plugins/reposync.py:63
 msgid "download all packages from remote repo"
@@ -1410,7 +1410,7 @@ msgstr "kur glabāt lejupielādētos repozitorijus"
 
 #: plugins/reposync.py:92
 msgid "try to set local timestamps of local files by the one on the server"
-msgstr "mēģināt iestatīt lokālo failu laikspiedolus pēc servera laikspiedoliem"
+msgstr "mēģināt iestatīt lokālo datņu laikspiedolus pēc servera laikspiedoliem"
 
 #: plugins/reposync.py:95
 msgid "download only source packages"
@@ -1425,7 +1425,7 @@ msgid ""
 "Filesystem path that is considered safe for writing. Defaults to download "
 "path."
 msgstr ""
-"Failu sistēmas ceļš, kas uzskatāms par drošu rakstīšanai. Pēc noklusējuma "
+"Datņu sistēmas ceļš, kas uzskatāms par drošu rakstīšanai. Pēc noklusējuma "
 "lejupielādes ceļš."
 
 #: plugins/reposync.py:102
@@ -1448,7 +1448,7 @@ msgstr "Neizdevās iegūt metadatu spoguļserveri: %s"
 
 #: plugins/reposync.py:168
 msgid "Failed to get mirror for the group file."
-msgstr "Neizdevās iegūt grupu faila spoguļserveri."
+msgstr "Neizdevās iegūt grupu datnes spoguļserveri."
 
 #: plugins/reposync.py:187
 #, python-brace-format
@@ -1476,7 +1476,7 @@ msgstr "[DZĒSTS] %s"
 #: plugins/reposync.py:236
 #, python-format
 msgid "failed to delete file %s"
-msgstr "neizdevās dzēst failu %s"
+msgstr "neizdevās dzēst datni %s"
 
 #: plugins/reposync.py:245
 #, python-format
@@ -1524,7 +1524,7 @@ msgstr "Ekrāna izdzišanu nevar atspējot: %s"
 #: plugins/system_upgrade.py:145
 #, python-format
 msgid "Failed loading state file: %s, continuing with empty state."
-msgstr "Neizdevās ielādēt stāvokļa failu: %s, turpina ar tukšu stāvokli."
+msgstr "Neizdevās ielādēt stāvokļa datni: %s, turpina ar tukšu stāvokli."
 
 #: plugins/system_upgrade.py:293
 msgid "The following boots appear to contain upgrade logs:"
@@ -1605,7 +1605,7 @@ msgstr "jaunināšana jau ieplānota"
 
 #: plugins/system_upgrade.py:545
 msgid "trigger file does not exist. exiting quietly."
-msgstr "trigera fails neeksistē. klusi iziet."
+msgstr "trigera datne neeksistē. klusi iziet."
 
 #: plugins/system_upgrade.py:548
 msgid "another upgrade tool is running. exiting quietly."
@@ -1718,14 +1718,14 @@ msgstr "versionlock spraudņa izslēgumi netika lietoti"
 #, python-brace-format
 msgid "Versionlock plugin: number of lock rules from file \"{}\" applied: {}"
 msgstr ""
-"versionlock spraudnis: lietoto fiksēšanas kārtulu skaits no faila „{}”: {}"
+"versionlock spraudnis: lietoto fiksēšanas kārtulu skaits no datnes „{}”: {}"
 
 #: plugins/versionlock.py:44
 #, python-brace-format
 msgid ""
 "Versionlock plugin: number of exclude rules from file \"{}\" applied: {}"
 msgstr ""
-"versionlock spraudnis: lietoto izslēgšanas kārtulu skaits no faila „{}”: {}"
+"versionlock spraudnis: lietoto izslēgšanas kārtulu skaits no datnes „{}”: {}"
 
 #: plugins/versionlock.py:45
 msgid "Versionlock plugin: could not parse pattern:"
