@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-02 09:11+0000\n"
-"PO-Revision-Date: 2026-12-03 15:56+0000\n"
+"PO-Revision-Date: 2026-12-15 09:18+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/dnf/dnf-"
 "plugins-core-l10n-master/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: plugins/builddep.py:45
 msgid "[PACKAGE|PACKAGE.spec]"
@@ -650,7 +650,7 @@ msgstr "Nevar atrast atbilsmi"
 
 #: plugins/download.py:41
 msgid "Download package to current directory"
-msgstr "Lejupielādēt pakotni pašreizējā mapē"
+msgstr "Lejupielādēt pakotni pašreizējā direktorijā"
 
 #: plugins/download.py:51
 msgid "packages to download"
@@ -875,12 +875,12 @@ msgstr "Uzskaitīt instalētās pakotnes, ko nepieprasa neviena cita pakotne"
 #: plugins/local.py:122
 #, python-brace-format
 msgid "Unable to create a directory '{}' due to '{}'"
-msgstr "Nevar izveidot mapi „{}”, iemesls: „{}”"
+msgstr "Nevar izveidot direktoriju „{}”, iemesls: „{}”"
 
 #: plugins/local.py:126
 #, python-brace-format
 msgid "'{}' is not a directory"
-msgstr "„{}” nav mape"
+msgstr "„{}” nav direktorija"
 
 #: plugins/local.py:135
 #, python-brace-format
@@ -922,7 +922,7 @@ msgstr "iekļaut arī pirmkoda pakotnes"
 
 #: plugins/manifest.py:56
 msgid "explicitly specify basearchs to use"
-msgstr "eksplicīti norādīt lietojamās bāzes arhitektūras"
+msgstr "tieši norādīt lietojamās bāzes arhitektūras"
 
 #: plugins/manifest.py:57
 msgid ""
@@ -930,7 +930,7 @@ msgid ""
 "directories"
 msgstr ""
 "sadalīt pakotnes pēc bāzes arhitektūras atsevišķās manifesta datnēs vai "
-"lejupielādes mapēs"
+"lejupielādes direktorijās"
 
 #: plugins/manifest.py:84
 #, python-format
@@ -949,8 +949,8 @@ msgid ""
 "the '%s.yaml' suffix, keep only one file, or specify a file explicitly using "
 "the '--manifest' option."
 msgstr ""
-"Mapē atrastas vairākas manifesta datnes. Lietojiet datnes nosaukumu ar "
-"sufiksu „%s.yaml”, atstājiet tikai vienu datni vai norādiet datni eksplicīti "
+"Direktorijā atrastas vairākas manifesta datnes. Lietojiet datnes nosaukumu "
+"ar sufiksu „%s.yaml”, atstājiet tikai vienu datni vai norādiet datni tieši "
 "ar opciju „--manifest”."
 
 #: plugins/manifest.py:496
@@ -1317,7 +1317,7 @@ msgstr "Neviens nenodrošina: „%s”"
 
 #: plugins/repomanage.py:45
 msgid "Manage a directory of rpm packages"
-msgstr "Pārvaldīt rpm pakotņu mapi"
+msgstr "Pārvaldīt rpm pakotņu direktoriju"
 
 #: plugins/repomanage.py:59
 msgid "Pass either --old or --new, not both!"
@@ -1362,7 +1362,7 @@ msgstr "Paturamo jaunāko pakotņu skaits N — pēc noklusējuma 1"
 
 #: plugins/repomanage.py:234
 msgid "Path to directory"
-msgstr "Ceļš uz mapi"
+msgstr "Ceļš uz direktoriju"
 
 #: plugins/reposync.py:63
 msgid "download all packages from remote repo"
